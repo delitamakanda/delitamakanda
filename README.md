@@ -116,10 +116,10 @@ J’aime partir d’un besoin métier, comprendre le contexte, puis construire d
   <summary>⚡ Activité GitHub récente</summary>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#2](https://github.com/delitamakanda/cli-multi-agent/pull/2) in [delitamakanda/cli-multi-agent](https://github.com/delitamakanda/cli-multi-agent)
-2. 💪 Opened PR [#2](https://github.com/delitamakanda/cli-multi-agent/pull/2) in [delitamakanda/cli-multi-agent](https://github.com/delitamakanda/cli-multi-agent)
-3. 🎉 Merged PR [#21](https://github.com/delitamakanda/fanfiction-front-vue/pull/21) in [delitamakanda/fanfiction-front-vue](https://github.com/delitamakanda/fanfiction-front-vue)
-4. 💪 Opened PR [#21](https://github.com/delitamakanda/fanfiction-front-vue/pull/21) in [delitamakanda/fanfiction-front-vue](https://github.com/delitamakanda/fanfiction-front-vue)
+1. 🔒 Closed issue [#48](https://github.com/delitamakanda/angular-qrcode-restaurant/issues/48) in [delitamakanda/angular-qrcode-restaurant](https://github.com/delitamakanda/angular-qrcode-restaurant)
+2. 🔒 Closed issue [#50](https://github.com/delitamakanda/angular-qrcode-restaurant/issues/50) in [delitamakanda/angular-qrcode-restaurant](https://github.com/delitamakanda/angular-qrcode-restaurant)
+3. ℹ️ Labeled issue [#50](https://github.com/delitamakanda/angular-qrcode-restaurant/issues/50) in [delitamakanda/angular-qrcode-restaurant](https://github.com/delitamakanda/angular-qrcode-restaurant)
+4. ℹ️ Unlabeled issue [#50](https://github.com/delitamakanda/angular-qrcode-restaurant/issues/50) in [delitamakanda/angular-qrcode-restaurant](https://github.com/delitamakanda/angular-qrcode-restaurant)
 <!--END_SECTION:activity-->
 
 </details>
