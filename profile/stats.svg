@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">D&#233;lita Makanda&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 165, Total Commits  (last year) : 1007, Total PRs: 258, Total Issues: 439, Contributed to (last year): 1</desc>
+        <desc id="descId">Total Stars Earned: 165, Total Commits  (last year) : 1001, Total PRs: 258, Total Issues: 439, Contributed to (last year): 1</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 26.42589844756698;
+        stroke-dashoffset: 26.468970330443895;
       }
     }
   
