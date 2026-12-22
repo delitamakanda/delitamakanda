@@ -116,10 +116,10 @@ J’aime partir d’un besoin métier, comprendre le contexte, puis construire d
   <summary>⚡ Activité GitHub récente</summary>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#350](https://github.com/delitamakanda/scraper-kr-fashion-shops/pull/350) in [delitamakanda/scraper-kr-fashion-shops](https://github.com/delitamakanda/scraper-kr-fashion-shops)
-2. 💪 Opened PR [#350](https://github.com/delitamakanda/scraper-kr-fashion-shops/pull/350) in [delitamakanda/scraper-kr-fashion-shops](https://github.com/delitamakanda/scraper-kr-fashion-shops)
-3. 🎉 Merged PR [#348](https://github.com/delitamakanda/scraper-kr-fashion-shops/pull/348) in [delitamakanda/scraper-kr-fashion-shops](https://github.com/delitamakanda/scraper-kr-fashion-shops)
-4. 💪 Opened PR [#348](https://github.com/delitamakanda/scraper-kr-fashion-shops/pull/348) in [delitamakanda/scraper-kr-fashion-shops](https://github.com/delitamakanda/scraper-kr-fashion-shops)
+1. ℹ️ Labeled issue [#59](https://github.com/delitamakanda/angular-qrcode-restaurant/issues/59) in [delitamakanda/angular-qrcode-restaurant](https://github.com/delitamakanda/angular-qrcode-restaurant)
+2. ℹ️ Unlabeled issue [#59](https://github.com/delitamakanda/angular-qrcode-restaurant/issues/59) in [delitamakanda/angular-qrcode-restaurant](https://github.com/delitamakanda/angular-qrcode-restaurant)
+3. ℹ️ Assigned issue [#59](https://github.com/delitamakanda/angular-qrcode-restaurant/issues/59) in [delitamakanda/angular-qrcode-restaurant](https://github.com/delitamakanda/angular-qrcode-restaurant)
+4. 🔒 Closed issue [#61](https://github.com/delitamakanda/angular-qrcode-restaurant/issues/61) in [delitamakanda/angular-qrcode-restaurant](https://github.com/delitamakanda/angular-qrcode-restaurant)
 <!--END_SECTION:activity-->
 
 </details>
