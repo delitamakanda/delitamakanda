@@ -116,10 +116,10 @@ J’aime partir d’un besoin métier, comprendre le contexte, puis construire d
   <summary>⚡ Activité GitHub récente</summary>
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled issue [#59](https://github.com/delitamakanda/angular-qrcode-restaurant/issues/59) in [delitamakanda/angular-qrcode-restaurant](https://github.com/delitamakanda/angular-qrcode-restaurant)
-2. ℹ️ Unlabeled issue [#59](https://github.com/delitamakanda/angular-qrcode-restaurant/issues/59) in [delitamakanda/angular-qrcode-restaurant](https://github.com/delitamakanda/angular-qrcode-restaurant)
-3. ℹ️ Assigned issue [#59](https://github.com/delitamakanda/angular-qrcode-restaurant/issues/59) in [delitamakanda/angular-qrcode-restaurant](https://github.com/delitamakanda/angular-qrcode-restaurant)
-4. 🔒 Closed issue [#61](https://github.com/delitamakanda/angular-qrcode-restaurant/issues/61) in [delitamakanda/angular-qrcode-restaurant](https://github.com/delitamakanda/angular-qrcode-restaurant)
+1. 🔒 Closed issue [#61](https://github.com/delitamakanda/angular-ssr-taiwan/issues/61) in [delitamakanda/angular-ssr-taiwan](https://github.com/delitamakanda/angular-ssr-taiwan)
+2. ℹ️ Assigned PR [#63](https://github.com/delitamakanda/angular-ssr-taiwan/pull/63) in [delitamakanda/angular-ssr-taiwan](https://github.com/delitamakanda/angular-ssr-taiwan)
+3. ℹ️ Labeled issue [#61](https://github.com/delitamakanda/angular-ssr-taiwan/issues/61) in [delitamakanda/angular-ssr-taiwan](https://github.com/delitamakanda/angular-ssr-taiwan)
+4. ℹ️ Unlabeled issue [#61](https://github.com/delitamakanda/angular-ssr-taiwan/issues/61) in [delitamakanda/angular-ssr-taiwan](https://github.com/delitamakanda/angular-ssr-taiwan)
 <!--END_SECTION:activity-->
 
 </details>
